@@ -14,12 +14,8 @@ I enjoy building practical web applications and solving real-world problems thro
 
 ### 🧠 My Mindset
 
-> "In my mind, I'm always the best."
-
-*Believe in yourself. Keep improving. Let your work speak.*
-
----
-
+> "**In my mind, I'm always the best**."
+                                 -CR 
 ## 💻 Tech Stack
 
 **Languages**
@@ -83,7 +79,7 @@ An educational platform focused on sharing and accessing question-bank resources
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyanvejandla21-max)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyan-vejandla-977717329/)
 
 ---
 
