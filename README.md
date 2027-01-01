@@ -1,17 +1,12 @@
 # Kalyan Vejandla ♂️
 
 ### Full-Stack Developer · Computer Science Student
-
-I like understanding how things work beneath the surface—from the interface a user interacts with to the systems that process their requests.
-
 I'm building my full-stack foundation, experimenting with AI, and learning by building applications that solve real problems.
-
 ---
-
-### ✨A thought I build by.
+### ✨ A thought I build by.
 
 > **"In my mind, I'm always the best."**
-                                   
+
 *Not because there's nothing left to learn, but because I refuse to put a limit on what I can become.*
 
 ---
@@ -47,27 +42,38 @@ A web-based platform designed to support online assessments and examination mana
 
 An educational platform focused on making question-bank resources easier to share and access.
 
-### 04 / Technologies
+---
 
-**Languages:** JavaScript · TypeScript · Python
+### 04 / Technologies & Tools
 
-**Frontend:** React · HTML · CSS
+**Languages**
 
-**Backend:** Node.js · Express.js
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python&theme=dark](https://skillicons.dev/icons?i=js,ts,python\&theme=dark)" />
+\</p>
 
-**Database:** MongoDB · MySQL
+**Frontend Development**
 
-**Tools:** Git · GitHub · VS Code
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,html,css&theme=dark](https://skillicons.dev/icons?i=react,html,css\&theme=dark)" /> \</p>
+
+**Backend & Database**
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" /> \</p>
+
+**Development Tools**
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" /> \</p>
+
+---
+
 ### Let's connect.
 
 If you're working on something interesting, have an idea to discuss, or simply want to talk technology, feel free to reach out.
 
-- **GitHub:** https://github.com/kalyanvejandla21-max
-- **LinkedIn:** [https://www.linkedin.com/in/kalyan-vejandla-977717329/]
-- **Email:** [kalyanvejandla21@gmail.com]
-- **instgram**[https://www.instagram.com/gowthammmmm_21/]
+\<p align="left">   \<a href="[https://github.com/kalyanvejandla21-max](https://github.com/kalyanvejandla21-max)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/kalyan-vejandla-977717329/](https://www.linkedin.com/in/kalyan-vejandla-977717329/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:kalyanvejandla21\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/gowthammmmm_21/](https://www.instagram.com/gowthammmmm_21/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+
 ---
 
-<p align="center">
-  <i>Still learning. Still building. Never standing still.</i>
-</p>
+\<p align="center">
+&#x20; \<i>Still learning. Still building. Never standing still.\</i>
+\</p>
