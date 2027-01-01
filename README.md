@@ -1,8 +1,11 @@
 # Kalyan Vejandla ♂️
 
 ### Full-Stack Developer · Computer Science Student
+
 I'm building my full-stack foundation, experimenting with AI, and learning by building applications that solve real problems.
+
 ---
+
 ### ✨ A thought I build by.
 
 > **"In my mind, I'm always the best."**
@@ -48,21 +51,19 @@ An educational platform focused on making question-bank resources easier to shar
 
 **Languages**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python&theme=dark](https://skillicons.dev/icons?i=js,ts,python\&theme=dark)" />
-\</p>
+![JavaScript](https://skillicons.dev/icons?i=js) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Python](https://skillicons.dev/icons?i=py)
 
 **Frontend Development**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,html,css&theme=dark](https://skillicons.dev/icons?i=react,html,css\&theme=dark)" /> \</p>
+![React](https://skillicons.dev/icons?i=react) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
 
 **Backend & Database**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" /> \</p>
+![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![MySQL](https://skillicons.dev/icons?i=mysql)
 
 **Development Tools**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" /> \</p>
+![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode)
 
 ---
 
@@ -70,10 +71,13 @@ An educational platform focused on making question-bank resources easier to shar
 
 If you're working on something interesting, have an idea to discuss, or simply want to talk technology, feel free to reach out.
 
-\<p align="left">   \<a href="[https://github.com/kalyanvejandla21-max](https://github.com/kalyanvejandla21-max)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/kalyan-vejandla-977717329/](https://www.linkedin.com/in/kalyan-vejandla-977717329/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:kalyanvejandla21\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/gowthammmmm_21/](https://www.instagram.com/gowthammmmm_21/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyanvejandla21-max)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyan-vejandla-977717329/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kalyanvejandla21@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gowthammmmm_21/)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Still learning. Still building. Never standing still.\</i>
-\</p>
+<p align="center">
+  <i>Still learning. Still building. Never standing still.</i>
+</p>
