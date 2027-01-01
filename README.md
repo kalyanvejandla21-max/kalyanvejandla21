@@ -1,85 +1,84 @@
-# Hey there! I'm Kalyan Vejandla 👋
+# Kalyan Vejandla.
 
-### Full-Stack Developer | CSE Student | AI/ML Explorer
+### Full-Stack Developer · Computer Science Student
 
-I enjoy building practical web applications and solving real-world problems through technology. I'm passionate about full-stack development and continuously exploring Artificial Intelligence and Machine Learning.
+I like understanding how things work beneath the surface — from the interface a user interacts with to the systems processing their requests.
 
-- 🔭 Currently working on full-stack development projects.
-- 🌱 Exploring AI, Machine Learning and modern software engineering.
-- 💻 Interested in building scalable and useful applications.
-- 🎯 Focused on improving my development skills through hands-on projects.
-- 🤝 Always open to learning and collaborating.
+I'm building my foundation in full-stack engineering, experimenting with AI, and learning by creating applications that solve actual problems.
 
 ---
 
-### 🧠 My Mindset
+### A thought I build by.
 
-> "**In my mind, I'm always the best**."
-                                 -CR 
-## 💻 Tech Stack
+> **"In my mind, I'm always the best."**
 
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend & Backend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Database & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+*Not because there's nothing left to learn, but because I refuse to put a limit on what I can become.*
 
 ---
 
-## 🚀 Featured Projects
+### 01 / What I build
 
-### 1. Sri Lakshmi Sarees
-An e-commerce application developed for an online saree business.
+- Full-stack web applications that address practical needs.
+- Backend systems, APIs and database-driven solutions.
+- User-focused interfaces with attention to functionality and experience.
 
-### 2. Online Examination Portal
-A web-based examination platform designed to support online assessments.
+### 02 / What I'm exploring
 
-### 3. Question Bank Exchange
-An educational platform focused on sharing and accessing question-bank resources.
+- Modern full-stack development.
+- Artificial Intelligence and Machine Learning.
+- Backend architecture and database design.
+- Writing maintainable code and solving problems systematically.
+
+### 03 / Selected work
+
+**Academic Feedback Intelligence System**
+
+Developing a platform to turn academic feedback into meaningful insights and help institutions understand student feedback more effectively.
+
+**Sri Lakshmi Sarees**
+
+An e-commerce application built around the needs of a real-world saree business.
+
+**Online Examination Portal**
+
+A web-based platform designed to support online assessments and examination management.
+
+**Question Bank Exchange**
+
+An educational platform focused on making question-bank resources easier to share and access.
+
+### 04 / Technologies
+
+**Languages:** JavaScript · TypeScript · Python
+
+**Frontend:** React · HTML · CSS
+
+**Backend:** Node.js · Express.js
+
+**Database:** MongoDB · MySQL
+
+**Tools:** Git · GitHub · VS Code
 
 ---
 
-## 📈 Currently Exploring
+### 05 / Beyond the code
 
-- Full-Stack Application Development
-- REST API Development
-- Database Architecture
-- Artificial Intelligence & Machine Learning
-- Software Engineering Best Practices
+I believe good engineering is not just about writing code. It's about understanding a problem, making thoughtful decisions, testing ideas and taking responsibility for what you build.
+
+I'm here to learn, experiment, collaborate and get better with every project.
 
 ---
 
-## 📊 GitHub Statistics
+### Let's connect.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kalyanvejandla21-max&show_icons=true&theme=github_dark&hide_border=true)
+If you're working on something interesting, have an idea to discuss, or simply want to talk technology, feel free to reach out.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalyanvejandla21-max&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=kalyanvejandla21-max&theme=github-dark-blue&hide_border=true)
-
+- **GitHub:** https://github.com/kalyanvejandla21-max
+- **LinkedIn:** [https://www.linkedin.com/in/kalyan-vejandla-977717329/]
+- **Email:** [kalyanvejandla21@gmail.com]
+- **instgram**[https://www.instagram.com/gowthammmmm_21/]
 ---
 
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyanvejandla21-max)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyan-vejandla-977717329/)
-
----
-
+<p align="center">
+  <i>Still learning. Still building. Never standing still.</i>
+</p>
